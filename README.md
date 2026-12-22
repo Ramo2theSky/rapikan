@@ -22,7 +22,7 @@ standardize_city("Atlantis")             # None  (never guesses wildly)
 
 ## Why
 
-I hit this problem while working with real customer data at an Indonesian telco as an intern: the same business unit appeared under many spellings, so regional reports came out incomplete. Global libraries such as `phonenumbers` or `usaddress` don't know that "Jaksel" is a city, that "P.T." and ", Tbk" are legal forms, or that NPWP moved from 15 to 16 digits in 2024.
+I hit this problem while working with real customer data as an intern at an Indonesian ICT company: the same business unit appeared under many spellings, so regional reports came out incomplete. Global libraries such as `phonenumbers` or `usaddress` don't know that "Jaksel" is a city, that "P.T." and ", Tbk" are legal forms, or that NPWP moved from 15 to 16 digits in 2024.
 
 ## What's inside
 
