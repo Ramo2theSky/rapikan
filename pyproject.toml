@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "rapikan"
-version = "0.1.0"
+dynamic = ["version"]
 description = "Tidy up messy Indonesian data: company names, phone numbers, NPWP and city names."
 readme = "README.md"
 license = "MIT"
@@ -19,6 +19,9 @@ dev = ["pytest>=7"]
 
 [project.urls]
 Homepage = "https://github.com/Ramo2theSky/rapikan"
+
+[tool.hatch.version]
+path = "src/rapikan/__init__.py"
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]
