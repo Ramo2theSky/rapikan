@@ -3,7 +3,7 @@
 Each line is a small, self-contained change: code + test + a line in the changelog. One a day.
 
 ## Phase 1: Solid core (weeks 1–2)
-- [ ] Add CHANGELOG.md and a `__version__` bump routine
+- [x] Add CHANGELOG.md and a `__version__` bump routine
 - [ ] Full list of landline area codes from the Komdigi numbering plan
 - [ ] Phone: detect and strip extensions (`ext. 123`, `pes. 12`)
 - [ ] Phone: handle multiple numbers in one cell (`0812xxx / 0813xxx`)
