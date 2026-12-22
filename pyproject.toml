@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Tidy up messy Indonesian data: company names, phone numbers, NPWP and city names."
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "Muhammad Yusuf Ramadhan" }]
 keywords = ["indonesia", "data-cleaning", "data-quality", "entity-resolution", "npwp", "phone-number"]
 classifiers = ["Programming Language :: Python :: 3", "Natural Language :: Indonesian", "Topic :: Scientific/Engineering :: Information Analysis"]
