@@ -69,3 +69,13 @@ def test_city(raw, city):
 
 def test_city_does_not_guess():
     assert standardize_city("Atlantis") is None and standardize_city(None) is None
+
+
+def test_area_codes_table_is_consistent():
+    from rapikan.phone import AREA_CODES
+
+    for code in AREA_CODES:
+        assert code.startswith("0") and code.isdigit() and len(code) in (3, 4)
+    # A 4-digit code that starts with a 3-digit one (say 0215 vs 021) would steal that city's numbers.
+    three = {c for c in AREA_CODES if len(c) == 3}
+    assert not [c for c in AREA_CODES if len(c) == 4 and c[:3] in three]
