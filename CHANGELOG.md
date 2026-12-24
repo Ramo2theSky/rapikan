@@ -6,6 +6,9 @@ and the project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+- `phone_info()` now knows landline area codes for 70 cities across Indonesia, loaded from `data/area_codes.csv`.
+
 ### Changed
 - Minimum Python version is now 3.10. CI tests on 3.10 and 3.13.
 - The version number now lives only in `src/rapikan/__init__.py`.
