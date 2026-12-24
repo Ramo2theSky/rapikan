@@ -1,8 +1,10 @@
 """Indonesian phone numbers: normalize any format and tell mobile operator or landline area."""
 from __future__ import annotations
 
+import csv
 import re
 from dataclasses import dataclass
+from importlib.resources import files
 
 from ._utils import is_blank
 
@@ -17,11 +19,14 @@ OPERATORS = {
 }
 _PREFIX = {p: op for op, ps in OPERATORS.items() for p in ps}
 
-# Landline area codes (a starter set; see ROADMAP for the full list).
-AREA_CODES = {
-    "021": "Jakarta", "022": "Bandung", "024": "Semarang", "031": "Surabaya", "061": "Medan",
-    "0274": "Yogyakarta", "0361": "Denpasar", "0411": "Makassar", "0251": "Bogor", "0341": "Malang",
-}
+
+def _load_area_codes() -> dict[str, str]:
+    text = files("rapikan").joinpath("data/area_codes.csv").read_text(encoding="utf-8")
+    return {row["code"]: row["area"] for row in csv.DictReader(text.splitlines())}
+
+
+# Landline area codes, 3 or 4 digits with the leading 0 ("021", "0274").
+AREA_CODES = _load_area_codes()
 
 
 @dataclass(frozen=True)
