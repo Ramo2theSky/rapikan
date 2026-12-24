@@ -33,6 +33,19 @@ def test_landline_area():
     assert phone_info("021-5551234").area == "Jakarta"
 
 
+@pytest.mark.parametrize("raw, area", [
+    ("(0370) 123456", "Mataram"),
+    ("0561 765432", "Pontianak"),
+    ("0651-22334", "Banda Aceh"),
+    ("+62 967 531234", "Jayapura"),
+    ("0431 862345", "Manado"),
+    ("0321 391234", "Mojokerto"),   # 4-digit code, not Surabaya's 031
+])
+def test_landline_outside_java(raw, area):
+    i = phone_info(raw)
+    assert i.kind == "landline" and i.area == area and i.valid
+
+
 def test_invalid_and_blank_phone():
     assert not phone_info("021").valid
     assert phone_info(None) is None and format_phone("") is None
