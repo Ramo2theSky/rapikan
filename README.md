@@ -13,6 +13,7 @@ legal_form("PT Telkom Indonesia (Persero) Tbk")   # 'PT (Persero) Tbk'
 phone_info("+62 857-1234-5678")
 # PhoneInfo(national='085712345678', e164='+6285712345678', kind='mobile', operator='Indosat', valid=True)
 phone_info("(0274) 512345").area         # 'Yogyakarta'
+phone_info("(0264) 201234").regions      # ('Kabupaten Karawang bagian timur', 'Kabupaten Purwakarta')
 
 format_npwp("012345678901234")           # '01.234.567.8-901.234'
 standardize_city("Jaksel")               # 'Jakarta Selatan'
@@ -29,7 +30,7 @@ I hit this problem while working with real customer data as an intern at an Indo
 | Module | Handles |
 |---|---|
 | `company` | Legal forms (PT, CV, UD, Persero, Perum, Tbk, Koperasi, Yayasan) and a matching key |
-| `phone` | Any format → E.164 or national; mobile operator by prefix; landline area code |
+| `phone` | Any format → E.164 or national; mobile operator by prefix; all 314 landline area codes with the regions they cover |
 | `npwp` | 15-digit (legacy) and 16-digit NPWP: clean, structural check, format |
 | `region` | City aliases and abbreviations, administrative prefixes, safe fuzzy matching |
 
@@ -48,6 +49,7 @@ See [ROADMAP.md](ROADMAP.md). Small, well-tested steps toward full coverage of I
 ## Limits
 
 - Validation is structural: a well-formed NPWP may still be unregistered.
+- A landline area code tells you the service area, not the exact city. `area` is the main place a code serves; `regions` lists all of them. The table comes from [Indonesian Wikipedia](https://id.wikipedia.org/wiki/Nomor_telepon_di_Indonesia) (CC BY-SA 4.0).
 - Operator prefixes reflect original allocation. Indonesia has no mobile number portability today, so this is usually right.
 
 MIT License

@@ -5,10 +5,11 @@ Each line is a small, self-contained change: code + test + a line in the changel
 ## Phase 1: Solid core (weeks 1–2)
 - [x] Add CHANGELOG.md and a `__version__` bump routine
 - [x] Landline area codes for 70 main cities, in a bundled CSV
-- [ ] Complete area code list (all regencies) with the regions each code covers
+- [x] Complete area code list (all regencies) with the regions each code covers
 - [ ] Phone: detect and strip extensions (`ext. 123`, `pes. 12`)
 - [ ] Phone: handle multiple numbers in one cell (`0812xxx / 0813xxx`)
 - [ ] Company: more legal forms (PT PMA, Perseroda, BUMD, Firma, Persekutuan Komanditer)
+- [ ] Organisation names: government bodies (`Pemkab`, `Pemkot`, `Pemprov`, `Dinas`, `Kementerian`) with a matching key
 - [ ] Company: common abbreviations (`Ind.` → Indonesia, `Tek.` → Teknologi)
 - [ ] Company: optional removal of generic words (`Group`, `Indonesia`) for matching
 - [ ] NPWP: convert 15-digit legacy NPWP to 16-digit form (prefix 0)

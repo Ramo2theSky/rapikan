@@ -7,7 +7,9 @@ and the project uses [Semantic Versioning](https://semver.org/).
 ## [Unreleased]
 
 ### Added
-- `phone_info()` now knows landline area codes for 70 cities across Indonesia, loaded from `data/area_codes.csv`.
+- `phone_info()` now knows all 314 landline area codes in Indonesia, loaded from `data/area_codes.csv`.
+- `PhoneInfo.province` and `PhoneInfo.regions`: which province and which regencies or cities a landline code covers (0264 covers Purwakarta and eastern Karawang).
+- `scripts/build_area_codes.py` rebuilds the table from Indonesian Wikipedia.
 
 ### Changed
 - Minimum Python version is now 3.10. CI tests on 3.10 and 3.13.
