@@ -79,3 +79,36 @@ def test_area_codes_table_is_consistent():
     # A 4-digit code that starts with a 3-digit one (say 0215 vs 021) would steal that city's numbers.
     three = {c for c in AREA_CODES if len(c) == 3}
     assert not [c for c in AREA_CODES if len(c) == 4 and c[:3] in three]
+
+
+def test_area_code_covers_several_regencies():
+    i = phone_info("(0264) 201234")
+    assert i.area == "Purwakarta" and i.province == "Jawa Barat"
+    assert "Kabupaten Karawang bagian timur" in i.regions
+    assert "Kabupaten Purwakarta" in i.regions
+
+
+def test_area_code_across_provinces():
+    i = phone_info("021 5551234")
+    assert i.province == "Daerah Khusus Jakarta; Jawa Barat; Banten"
+    assert "Kota Tangerang Selatan" in i.regions
+
+
+@pytest.mark.parametrize("raw, area", [
+    ("0626 21234", "Pangururan"),
+    ("0969 31234", "Wamena"),
+    ("0652 21234", "Sabang"),
+])
+def test_small_area_codes(raw, area):
+    assert phone_info(raw).area == area
+
+
+def test_full_area_code_table():
+    from rapikan.phone import AREA_CODES
+
+    assert len(AREA_CODES) >= 300
+
+
+def test_mobile_has_no_regions():
+    i = phone_info("0812 3456 7890")
+    assert i.province is None and i.regions == ()
