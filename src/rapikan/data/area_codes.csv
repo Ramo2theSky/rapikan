@@ -1,71 +1,315 @@
-code,area
-021,Jakarta
-022,Bandung
-024,Semarang
-031,Surabaya
-061,Medan
-0231,Cirebon
-0251,Bogor
-0254,Serang
-0262,Garut
-0263,Cianjur
-0264,Purwakarta
-0265,Tasikmalaya
-0266,Sukabumi
-0267,Karawang
-0271,Surakarta
-0274,Yogyakarta
-0281,Purwokerto
-0283,Tegal
-0285,Pekalongan
-0291,Kudus
-0293,Magelang
-0298,Salatiga
-0321,Mojokerto
-0331,Jember
-0333,Banyuwangi
-0341,Malang
-0343,Pasuruan
-0351,Madiun
-0352,Ponorogo
-0354,Kediri
-0361,Denpasar
-0362,Singaraja
-0370,Mataram
-0374,Bima
-0380,Kupang
-0401,Kendari
-0411,Makassar
-0421,Parepare
-0431,Manado
-0435,Gorontalo
-0451,Palu
-0511,Banjarmasin
-0536,Palangka Raya
-0541,Samarinda
-0542,Balikpapan
-0548,Bontang
-0551,Tarakan
-0561,Pontianak
-0622,Pematangsiantar
-0631,Sibolga
-0645,Lhokseumawe
-0651,Banda Aceh
-0711,Palembang
-0717,Pangkal Pinang
-0721,Bandar Lampung
-0736,Bengkulu
-0741,Jambi
-0751,Padang
-0752,Bukittinggi
-0761,Pekanbaru
-0771,Tanjung Pinang
-0778,Batam
-0901,Timika
-0911,Ambon
-0921,Ternate
-0951,Sorong
-0967,Jayapura
-0971,Merauke
-0981,Biak
-0986,Manokwari
+code,area,province,regions
+021,Jakarta,Daerah Khusus Jakarta; Jawa Barat; Banten,Seluruh Kabupaten dan Kota Administrasi Daerah Khusus Jakarta; Kabupaten Bekasi; Kabupaten Bogor (Kewedanaan Jonggol); Kota Bekasi; Kota Depok bagian timur; Kabupaten Tangerang; Kota Tangerang; Kota Tangerang Selatan
+022,Bandung,Jawa Barat,Kabupaten Bandung; Kabupaten Bandung Barat; Kabupaten Sumedang bagian barat; Kota Bandung; Kota Cimahi
+0231,Cirebon,Jawa Barat,Kabupaten Cirebon; Kota Cirebon
+0232,Kuningan,Jawa Barat,Kabupaten Kuningan
+0233,Majalengka,Jawa Barat,Kabupaten Majalengka
+0234,Indramayu,Jawa Barat,Kabupaten Indramayu
+024,Semarang,Jawa Tengah,Kabupaten Demak bagian utara; Kabupaten Semarang bagian utara; Kota Semarang
+0251,Bogor,Jawa Barat,Kabupaten Bogor (kecuali Kewedanaan Jonggol); Kota Bogor; Kota Depok bagian barat
+0252,Lebak,Banten,Kabupaten Lebak
+0253,Pandeglang,Banten,Kabupaten Pandeglang
+0254,Serang,Banten,Kabupaten Serang; Kota Cilegon; Kota Serang
+0260,Subang,Jawa Barat,Kabupaten Subang
+0261,Sumedang,Jawa Barat,Kabupaten Sumedang bagian timur laut
+0262,Garut,Jawa Barat,Kabupaten Garut
+0263,Cianjur,Jawa Barat,Kabupaten Cianjur bagian barat laut
+0264,Purwakarta,Jawa Barat,Kabupaten Karawang bagian timur; Kabupaten Purwakarta
+0265,Tasikmalaya,Jawa Barat,Kabupaten Ciamis; Kabupaten Pangandaran; Kabupaten Tasikmalaya; Kota Banjar; Kota Tasikmalaya
+0266,Sukabumi,Jawa Barat,Kabupaten Cianjur bagian barat daya; Kabupaten Sukabumi; Kota Sukabumi
+0267,Karawang,Jawa Barat,Kabupaten Karawang bagian barat
+0271,Surakarta,Jawa Tengah,Kabupaten Boyolali bagian timur; Kabupaten Karanganyar; Kabupaten Sukoharjo; Kabupaten Sragen; Kota Surakarta
+0272,Klaten,Jawa Tengah,Kabupaten Klaten bagian timur laut
+0273,Wonogiri,Jawa Tengah,Kabupaten Wonogiri
+0274,Yogyakarta,Jawa Tengah; Daerah Istimewa Yogyakarta,Kabupaten Klaten bagian barat daya; Seluruh Kabupaten dan Kota Daerah Istimewa Yogyakarta
+0275,Purworejo,Jawa Tengah,Kabupaten Purworejo
+0276,Boyolali,Jawa Tengah,Kabupaten Boyolali bagian barat
+0280,Cilacap,Jawa Tengah,Kabupaten Cilacap bagian barat
+0281,Purwokerto,Jawa Tengah,Kabupaten Banyumas bagian utara; Kabupaten Purbalingga
+0282,Banyumas,Jawa Tengah,Kabupaten Banyumas bagian selatan; Kabupaten Cilacap bagian timur
+0283,Tegal,Jawa Tengah,Kabupaten Brebes bagian utara; Kabupaten Tegal bagian barat; Kota Tegal
+0284,Pemalang,Jawa Tengah,Kabupaten Pemalang; Kabupaten Tegal bagian timur
+0285,Pekalongan,Jawa Tengah,Kabupaten Batang bagian barat; Kabupaten Pekalongan; Kota Pekalongan; Kabupaten Pemalang bagian timur (Comal—Ulujami)
+0286,Banjarnegara,Jawa Tengah,Kabupaten Banjarnegara; Kabupaten Wonosobo
+0287,Banyumas,Jawa Tengah,Kabupaten Banyumas bagian tenggara; Kabupaten Kebumen
+0289,Brebes,Jawa Tengah,Kabupaten Brebes bagian selatan
+0291,Kudus,Jawa Tengah,Kabupaten Demak bagian timur; Kabupaten Jepara daratan; Kabupaten Kudus
+0292,Grobogan,Jawa Tengah,Kabupaten Grobogan
+0293,Magelang,Jawa Tengah,Kabupaten Magelang; Kabupaten Temanggung; Kota Magelang
+0294,Kendal,Jawa Tengah,Kabupaten Kendal; Kabupaten Batang bagian timur
+0295,Pati,Jawa Tengah,Kabupaten Pati; Kabupaten Rembang bagian barat
+0296,Blora,Jawa Tengah,Kabupaten Blora
+0297,Jepara,Jawa Tengah,Kabupaten Jepara kepulauan
+0298,Salatiga,Jawa Tengah,Kabupaten Semarang bagian selatan; Kota Salatiga
+031,Surabaya,Jawa Timur,Kabupaten Bangkalan; Kabupaten Gresik daratan; Kabupaten Mojokerto bagian utara; Kabupaten Sidoarjo bagian utara; Kota Surabaya
+0321,Mojokerto,Jawa Timur,Kabupaten Mojokerto bagian selatan; Kota Mojokerto; Kabupaten Jombang
+0322,Lamongan,Jawa Timur,Kabupaten Lamongan
+0323,Sampang,Jawa Timur,Kabupaten Sampang
+0324,Pamekasan,Jawa Timur,Kabupaten Pamekasan
+0325,Gresik,Jawa Timur,Kabupaten Gresik kepulauan
+0326,Sumenep,Jawa Timur,Kabupaten Sumenep wilayah Kepulauan Masalembu
+0327,Sumenep,Jawa Timur,Kabupaten Sumenep wilayah Kepulauan Kangean
+0328,Sumenep,Jawa Timur,Kabupaten Sumenep daratan
+0331,Jember,Jawa Timur,Kabupaten Jember bagian timur laut
+0332,Bondowoso,Jawa Timur,Kabupaten Bondowoso
+0333,Banyuwangi,Jawa Timur,Kabupaten Banyuwangi
+0334,Lumajang,Jawa Timur,Kabupaten Lumajang
+0335,Probolinggo,Jawa Timur,Kabupaten Probolinggo; Kota Probolinggo
+0336,Jember,Jawa Timur,Kabupaten Jember bagian barat daya
+0338,Situbondo,Jawa Timur,Kabupaten Situbondo
+0341,Malang,Jawa Timur,Kabupaten Malang bagian timur; Kota Batu; Kota Malang
+0342,Blitar,Jawa Timur,Kabupaten Blitar; Kota Blitar
+0343,Pasuruan,Jawa Timur,Kabupaten Mojokerto bagian timur; Kabupaten Sidoarjo bagian selatan; Kabupaten Pasuruan; Kota Pasuruan
+0351,Madiun,Jawa Timur,Kabupaten Madiun; Kabupaten Magetan; Kabupaten Ngawi; Kota Madiun
+0352,Ponorogo,Jawa Timur,Kabupaten Ponorogo
+0353,Bojonegoro,Jawa Timur,Kabupaten Bojonegoro
+0354,Kediri,Jawa Timur,Kabupaten Malang bagian barat; Kabupaten Kediri; Kota Kediri
+0355,Tulungagung,Jawa Timur,Kabupaten Tulungagung; Kabupaten Trenggalek
+0356,Tuban,Jawa Timur; Jawa Tengah,Kabupaten Tuban; Kabupaten Rembang bagian timur
+0357,Pacitan,Jawa Timur,Kabupaten Pacitan
+0358,Nganjuk,Jawa Timur,Kabupaten Nganjuk
+0361,Denpasar,Bali,Kabupaten Badung; Kabupaten Gianyar; Kabupaten Tabanan bagian selatan; Kota Denpasar
+0362,Singaraja,Bali,Kabupaten Buleleng
+0363,Karangasem,Bali,Kabupaten Karangasem
+0365,Jembrana,Bali,Kabupaten Jembrana
+0366,Bangli,Bali,Kabupaten Bangli; Kabupaten Klungkung
+0368,Tabanan,Bali,Kabupaten Tabanan bagian utara
+0370,Mataram,Nusa Tenggara Barat,Kabupaten Lombok Barat; Kabupaten Lombok Tengah; Kabupaten Lombok Utara; Kota Mataram
+0371,Sumbawa,Nusa Tenggara Barat,Kabupaten Sumbawa
+0372,Sumbawa Barat,Nusa Tenggara Barat,Kabupaten Sumbawa Barat
+0373,Dompu,Nusa Tenggara Barat,Kabupaten Dompu
+0374,Bima,Nusa Tenggara Barat,Kabupaten Bima; Kota Bima
+0376,Lombok Timur,Nusa Tenggara Barat,Kabupaten Lombok Timur
+0380,Kupang,Nusa Tenggara Timur,Kabupaten Kupang; Kabupaten Rote Ndao; Kabupaten Sabu Raijua; Kota Kupang
+0381,Ende,Nusa Tenggara Timur,Kabupaten Ende
+0382,Sikka,Nusa Tenggara Timur,Kabupaten Sikka
+0383,Flores Timur,Nusa Tenggara Timur,Kabupaten Flores Timur; Kabupaten Lembata
+0384,Nagekeo,Nusa Tenggara Timur,Kabupaten Nagekeo; Kabupaten Ngada
+0385,Manggarai,Nusa Tenggara Timur,Kabupaten Manggarai; Kabupaten Manggarai Barat; Kabupaten Manggarai Timur
+0386,Alor,Nusa Tenggara Timur,Kabupaten Alor
+0387,Sumba Barat,Nusa Tenggara Timur,Kabupaten Sumba Barat; Kabupaten Sumba Barat Daya; Kabupaten Sumba Tengah; Kabupaten Sumba Timur
+0388,Timor Tengah Selatan,Nusa Tenggara Timur,Kabupaten Timor Tengah Selatan; Kabupaten Timor Tengah Utara
+0389,Belu,Nusa Tenggara Timur,Kabupaten Belu; Kabupaten Malaka
+0401,Kendari,Sulawesi Tenggara,Kabupaten Bombana daratan; Kabupaten Konawe bagian timur; Kabupaten Konawe Kepulauan; Kabupaten Konawe Selatan; Kota Kendari
+0402,Baubau,Sulawesi Tenggara,Kabupaten Buton; Kabupaten Buton Selatan; Kabupaten Muna kawasan Pulau Buton; Kota Baubau
+0403,Bombana,Sulawesi Tenggara,Kabupaten Bombana kawasan Pulau Kabaena; Kabupaten Buton Tengah; Kabupaten Muna; Kabupaten Muna Barat
+0404,Wakatobi,Sulawesi Tenggara,Kabupaten Wakatobi
+0405,Kolaka,Sulawesi Tenggara,Kabupaten Kolaka; Kabupaten Kolaka Timur; Kabupaten Kolaka Utara)
+0408,Konawe,Sulawesi Tenggara,Kabupaten Konawe bagian barat; Kabupaten Konawe Utara
+0409,Morowali,Sulawesi Tengah,Kabupaten Morowali
+0410,Pangkajene,Sulawesi Selatan,Kabupaten Pangkajene; Kepulauan
+0411,Makassar,Sulawesi Selatan,Kabupaten Gowa bagian barat; Kabupaten Maros; Kota Makassar
+0413,Bantaeng,Sulawesi Selatan,Kabupaten Bantaeng; Kabupaten Bulukumba
+0414,Kepulauan Selayar,Sulawesi Selatan,Kabupaten Kepulauan Selayar
+0417,Gowa,Sulawesi Selatan,Kabupaten Gowa bagian timur
+0418,Takalar,Sulawesi Selatan,Kabupaten Takalar
+0419,Jeneponto,Sulawesi Selatan,Kabupaten Jeneponto
+0420,Enrekang,Sulawesi Selatan,Kabupaten Enrekang
+0421,Parepare,Sulawesi Selatan,Kabupaten Pinrang; Kabupaten Sidenreng Rappang; Kota Parepare
+0422,Majene,Sulawesi Barat,Kabupaten Majene
+0423,Tana Toraja,Sulawesi Selatan,Kabupaten Tana Toraja; Kabupaten Toraja Utara
+0424,Pasangkayu,Sulawesi Barat,Kabupaten Pasangkayu
+0426,Mamuju,Sulawesi Barat,Kabupaten Mamuju; Kabupaten Mamuju Tengah
+0427,Barru,Sulawesi Selatan,Kabupaten Barru
+0428,Mamasa,Sulawesi Barat,Kabupaten Mamasa; Kabupaten Polewali Mandar
+0430,Minahasa Selatan,Sulawesi Utara,Kabupaten Minahasa Selatan
+0431,Manado,Sulawesi Utara,Kabupaten Minahasa; Kabupaten Minahasa Utara bagian barat; Kota Manado; Kota Tomohon; Kabupaten Minahasa Tenggara
+0432,Kepulauan Siau Tagulandang Biaro,Sulawesi Utara,Kabupaten Kepulauan Siau Tagulandang Biaro; Kabupaten Kepulauan Sangihe; Kabupaten Kepulauan Talaud)
+0434,Kotamobagu,Sulawesi Utara,Kabupaten Bolaang Mongondow; Kabupaten Bolaang Mongondow Selatan; Kabupaten Bolaang Mongondow Timur; Kabupaten Bolaang Mongondow Utara; Kota Kotamobagu
+0435,Gorontalo,Gorontalo,Kabupaten Bone Bolango; Kabupaten Gorontalo; Kota Gorontalo
+0438,Bitung,Sulawesi Utara,Kabupaten Minahasa Utara bagian timur; Kota Bitung
+0442,Gorontalo Utara,Gorontalo,Kabupaten Gorontalo Utara
+0443,Boalemo,Gorontalo,Kabupaten Boalemo; Kabupaten Pohuwato
+0445,Buol,Sulawesi Tengah,Kabupaten Buol
+0450,Parigi Moutong,Sulawesi Tengah,Kabupaten Parigi Moutong bagian selatan
+0451,Palu,Sulawesi Tengah,Kota Palu; Kabupaten Donggala bagian utara
+0452,Poso,Sulawesi Tengah,Kabupaten Poso bagian utara
+0453,Tolitoli,Sulawesi Tengah,Kabupaten Tolitoli
+0454,Parigi Moutong,Sulawesi Tengah,Kabupaten Parigi Moutong bagian tengah
+0455,Parigi Moutong,Sulawesi Tengah,Kabupaten Parigi Moutong bagian utara
+0457,Donggala,Sulawesi Tengah,Kabupaten Donggala bagian selatan
+0458,Poso,Sulawesi Tengah,Kabupaten Poso bagian selatan
+0461,Banggai,Sulawesi Tengah,Kabupaten Banggai bagian selatan
+0462,Banggai Kepulauan,Sulawesi Tengah,Kabupaten Banggai Kepulauan; Kabupaten Banggai Laut
+0463,Banggai,Sulawesi Tengah,Kabupaten Banggai bagian utara
+0464,Tojo Una-Una,Sulawesi Tengah,Kabupaten Tojo Una-Una
+0465,Morowali Utara,Sulawesi Tengah,Kabupaten Morowali Utara
+0471,Palopo,Sulawesi Selatan,Kota Palopo; Kabupaten Luwu
+0472,Wajo,Sulawesi Selatan,Kabupaten Wajo bagian utara
+0473,Luwu Utara,Sulawesi Selatan,Kabupaten Luwu Utara
+0474,Luwu Timur,Sulawesi Selatan,Kabupaten Luwu Timur bagian utara
+0475,Luwu Timur,Sulawesi Selatan,Kabupaten Luwu Timur bagian selatan
+0481,Bone,Sulawesi Selatan,Kabupaten Bone
+0482,Sinjai,Sulawesi Selatan,Kabupaten Sinjai
+0484,Soppeng,Sulawesi Selatan,Kabupaten Soppeng
+0485,Wajo,Sulawesi Selatan,Kabupaten Wajo bagian selatan
+0511,Banjarmasin,Kalimantan Selatan,Kabupaten Banjar; Kabupaten Barito Kuala; Kota Banjarbaru; Kota Banjarmasin
+0512,Tanah Laut,Kalimantan Selatan,Kabupaten Tanah Laut
+0513,Kapuas,Kalimantan Tengah,Kabupaten Kapuas; Kabupaten Pulang Pisau
+0517,Hulu Sungai Selatan,Kalimantan Selatan,Kabupaten Hulu Sungai Selatan; Kabupaten Hulu Sungai Tengah; Kabupaten Tapin
+0518,Kotabaru,Kalimantan Selatan,Kabupaten Kotabaru; Kabupaten Tanah Bumbu
+0519,Barito Utara,Kalimantan Tengah,Kabupaten Barito Utara
+0522,Barito Timur,Kalimantan Tengah,Kabupaten Barito Timur bagian utara
+0525,Barito Selatan,Kalimantan Tengah,Kabupaten Barito Selatan
+0526,Balangan,Kalimantan Selatan; Kalimantan Tengah,Kabupaten Balangan; Kabupaten Tabalong; Kabupaten Barito Timur bagian selatan
+0527,Hulu Sungai Utara,Kalimantan Selatan,Kabupaten Hulu Sungai Utara
+0528,Murung Raya,Kalimantan Tengah,Kabupaten Murung Raya
+0531,Kotawaringin Timur,Kalimantan Tengah,Kabupaten Kotawaringin Timur bagian selatan
+0532,Kotawaringin Barat,Kalimantan Tengah,Kabupaten Kotawaringin Barat; Kabupaten Lamandau; Kabupaten Sukamara
+0534,Ketapang,Kalimantan Barat,Kabupaten Ketapang
+0535,Kayong Utara,Kalimantan Barat,Kabupaten Kayong Utara
+0536,Palangka Raya,Kalimantan Tengah,Kabupaten Katingan; Kota Palangka Raya
+0537,Gunung Mas,Kalimantan Tengah,Kabupaten Gunung Mas
+0538,Seruyan,Kalimantan Tengah,Kabupaten Seruyan
+0539,Kotawaringin Timur,Kalimantan Tengah,Kabupaten Kotawaringin Timur bagian utara
+0541,Samarinda,Kalimantan Timur,Kabupaten Kutai Kartanegara; Kota Samarinda
+0542,Balikpapan,Kalimantan Timur; Ibu Kota Nusantara,Kabupaten Penajam Paser Utara bagian timur laut; Kota Balikpapan; Seluruh Kecamatan; Kelurahan
+0543,Paser,Kalimantan Timur,Kabupaten Paser; Kabupaten Penajam Paser Utara bagian barat daya
+0545,Kutai Barat,Kalimantan Timur,Kabupaten Kutai Barat; Kabupaten Mahakam Ulu
+0548,Bontang,Kalimantan Timur,Kabupaten Kutai Timur bagian selatan; Kota Bontang
+0549,Kutai Timur,Kalimantan Timur,Kabupaten Kutai Timur bagian utara
+0551,Tarakan,Kalimantan Utara,Kabupaten Bulungan bagian timur laut; Kota Tarakan
+0552,Bulungan,Kalimantan Utara,Kabupaten Bulungan bagian barat daya; Kabupaten Tana Tidung
+0553,Malinau,Kalimantan Utara,Kabupaten Malinau
+0554,Berau,Kalimantan Timur,Kabupaten Berau
+0556,Nunukan,Kalimantan Utara,Kabupaten Nunukan
+0561,Pontianak,Kalimantan Barat,Kabupaten Kubu Raya; Kabupaten Mempawah; Kota Pontianak
+0562,Singkawang,Kalimantan Barat,Kabupaten Bengkayang; Kabupaten Sambas; Kota Singkawang
+0563,Landak,Kalimantan Barat,Kabupaten Landak
+0564,Sanggau,Kalimantan Barat,Kabupaten Sanggau; Kabupaten Sekadau
+0565,Sintang,Kalimantan Barat,Kabupaten Sintang
+0567,Kapuas Hulu,Kalimantan Barat,Kabupaten Kapuas Hulu
+0568,Melawi,Kalimantan Barat,Kabupaten Melawi
+061,Medan,Sumatera Utara,Kabupaten Deli Serdang bagian utara; Kota Binjai; Kota Medan; Kabupaten Serdang Bedagai bagian barat; serta Kabupaten Langkat bagian selatan
+0620,Langkat,Sumatera Utara,Kabupaten Langkat bagian utara
+0621,Tebing Tinggi,Sumatera Utara,Kabupaten Serdang Bedagai bagian timur; Kota Tebing Tinggi
+0622,Pematangsiantar,Sumatera Utara,Kabupaten Batu Bara; Kabupaten Simalungun bagian utara; Kota Pematangsiantar
+0623,Tanjung Balai,Sumatera Utara,Kabupaten Asahan; Kota Tanjung Balai
+0624,Labuhanbatu,Sumatera Utara; Riau,Kabupaten Labuhanbatu; Kabupaten Labuhanbatu Selatan; Kabupaten Labuhanbatu Utara; Kabupaten Rokan Hilir bagian utara
+0625,Toba,Sumatera Utara,Kabupaten Toba bagian utara; Daerah Wisata Tuktuk Siadong bagian timur; Daerah Wisata Parapat; Sidamanik; Pamatang Raya
+0626,Pangururan,Sumatera Utara,Daerah Wisata Pangururan
+0627,Dairi,Sumatera Utara; Aceh,Kabupaten Dairi; Kabupaten Pakpak Bharat; Kota Subulussalam
+0628,Deli Serdang,Sumatera Utara,Kabupaten Deli Serdang bagian selatan; Kabupaten Karo
+0629,Aceh Tenggara,Aceh,Kabupaten Aceh Tenggara
+0630,Nias Selatan,Sumatera Utara,Kabupaten Nias Selatan
+0631,Sibolga,Sumatera Utara,Kabupaten Tapanuli Tengah bagian tenggara; Kota Sibolga
+0632,Toba,Sumatera Utara,Kabupaten Toba bagian selatan
+0633,Humbang Hasundutan,Sumatera Utara,Kabupaten Humbang Hasundutan; Kabupaten Tapanuli Utara
+0634,Padangsidimpuan,Sumatera Utara,Kabupaten Tapanuli Selatan; Kota Padangsidimpuan
+0635,Padang Lawas Utara,Sumatera Utara,Kabupaten Padang Lawas Utara
+0636,Mandailing Natal,Sumatera Utara,Kabupaten Mandailing Natal; Kabupaten Padang Lawas
+0638,Tapanuli Tengah,Sumatera Utara,Kabupaten Tapanuli Tengah bagian barat laut
+0639,Gunung Sitoli,Sumatera Utara,Kabupaten Nias; Kabupaten Nias Barat; Kabupaten Nias Utara; Kota Gunung Sitoli
+0641,Langsa,Aceh,Kota Langsa; Kabupaten Aceh Tamiang
+0642,Gayo Lues,Aceh,Kabupaten Gayo Lues
+0643,Aceh Tengah,Aceh,Kabupaten Aceh Tengah; Kabupaten Bener Meriah
+0644,Bireuen,Aceh,Kabupaten Bireuen
+0645,Lhokseumawe,Aceh,Kabupaten Aceh Utara; Kota Lhokseumawe
+0646,Aceh Timur,Aceh,Kabupaten Aceh Timur
+0650,Simeulue,Aceh,Kabupaten Simeulue
+0651,Banda Aceh,Aceh,Kabupaten Aceh Besar; Kabupaten Aceh Jaya bagian barat laut; Kota Banda Aceh
+0652,Sabang,Aceh,Kota Sabang
+0653,Pidie,Aceh,Kabupaten Pidie; Kabupaten Pidie Jaya
+0654,Aceh Jaya,Aceh,Kabupaten Aceh Jaya bagian tenggara
+0655,Aceh Barat,Aceh,Kabupaten Aceh Barat; Kabupaten Nagan Raya
+0656,Aceh Selatan,Aceh,Kabupaten Aceh Selatan bagian barat laut
+0657,Aceh Selatan,Aceh,Kabupaten Aceh Selatan bagian tenggara
+0658,Aceh Singkil,Aceh,Kabupaten Aceh Singkil
+0659,Aceh Barat Daya,Aceh,Kabupaten Aceh Barat Daya
+0702,Empat Lawang,Sumatera Selatan,Kabupaten Empat Lawang
+0711,Palembang,Sumatera Selatan,Kabupaten Banyuasin; Kabupaten Ogan Ilir bagian barat; Kota Palembang
+0712,Ogan Ilir,Sumatera Selatan,Kabupaten Ogan Ilir bagian timur; Kabupaten Ogan Komering Ilir
+0713,Prabumulih,Sumatera Selatan,Kabupaten Muara Enim bagian timur; Kabupaten Penukal Abab Lematang Ilir; Kota Prabumulih
+0714,Musi Banyuasin,Sumatera Selatan,Kabupaten Musi Banyuasin
+0715,Bangka,Kepulauan Bangka Belitung,Kabupaten Bangka bagian utara
+0716,Bangka Barat,Kepulauan Bangka Belitung,Kabupaten Bangka Barat
+0717,Pangkal Pinang,Kepulauan Bangka Belitung,Kabupaten Bangka bagian selatan; Kota Pangkalpinang
+0718,Bangka Selatan,Kepulauan Bangka Belitung,Kabupaten Bangka Selatan; Kabupaten Bangka Tengah
+0719,Belitung,Kepulauan Bangka Belitung,Kabupaten Belitung; Kabupaten Belitung Timur
+0721,Bandar Lampung,Lampung,Kabupaten Lampung Selatan bagian utara; Kabupaten Pesawaran bagian utara; Kota Bandar Lampung
+0722,Tanggamus,Lampung,Kabupaten Tanggamus
+0723,Way Kanan,Lampung,Kabupaten Way Kanan
+0724,Lampung Utara,Lampung,Kabupaten Lampung Utara
+0725,Metro,Lampung,Kabupaten Lampung Tengah; Kabupaten Lampung Timur; Kota Metro
+0726,Mesuji,Lampung,Kabupaten Mesuji; Kabupaten Tulang Bawang; Kabupaten Tulang Bawang Barat
+0727,Lampung Selatan,Lampung,Kabupaten Lampung Selatan bagian selatan; Kabupaten Pesawaran bagian selatan
+0728,Lampung Barat,Lampung,Kabupaten Lampung Barat; Kabupaten Pesisir Barat
+0729,Pringsewu,Lampung,Kabupaten Pringsewu
+0730,Pagar Alam,Sumatera Selatan,Kabupaten Lahat bagian selatan; Kota Pagar Alam
+0731,Lahat,Sumatera Selatan,Kabupaten Lahat bagian utara
+0732,Kepahiang,Bengkulu,Kabupaten Kepahiang; Kabupaten Rejang Lebong
+0733,Lubuk Linggau,Sumatera Selatan,Kabupaten Musi Rawas; Kabupaten Musi Rawas Utara; Kota Lubuk Linggau
+0734,Muara Enim,Sumatera Selatan,Kabupaten Muara Enim bagian barat
+0735,Ogan Komering Ulu,Sumatera Selatan,Kabupaten Ogan Komering Ulu; Kabupaten Ogan Komering Ulu Selatan; Kabupaten Ogan Komering Ulu Timur
+0736,Bengkulu,Bengkulu,Kabupaten Bengkulu Utara bagian selatan; Kabupaten Bengkulu Tengah; Kabupaten Seluma; Kota Bengkulu
+0737,Bengkulu Utara,Bengkulu,Kabupaten Bengkulu Utara bagian utara; Kabupaten Mukomuko
+0738,Lebong,Bengkulu,Kabupaten Lebong
+0739,Bengkulu Selatan,Bengkulu,Kabupaten Bengkulu Selatan; Kabupaten Kaur
+0740,Tanjung Jabung Timur,Jambi,Kabupaten Tanjung Jabung Timur
+0741,Jambi,Jambi,Kabupaten Muaro Jambi; Kota Jambi
+0742,Tanjung Jabung Barat,Jambi,Kabupaten Tanjung Jabung Barat
+0743,Batanghari,Jambi,Kabupaten Batanghari
+0744,Tebo,Jambi,Kabupaten Tebo
+0745,Sarolangun,Jambi,Kabupaten Sarolangun
+0746,Merangin,Jambi,Kabupaten Merangin
+0747,Bungo,Jambi,Kabupaten Bungo
+0748,Sungai Penuh,Jambi,Kabupaten Kerinci; Kota Sungai Penuh
+0751,Padang,Sumatera Barat,Kabupaten Padang Pariaman; Kota Padang; Kota Pariaman
+0752,Bukittinggi,Sumatera Barat,Kabupaten Agam; Kabupaten Lima Puluh Kota; Kabupaten Tanah Datar; Kota Bukittinggi; Kota Padang Panjang; Kota Payakumbuh
+0753,Pasaman,Sumatera Barat,Kabupaten Pasaman; Kabupaten Pasaman Barat
+0754,Sawahlunto,Sumatera Barat,Kabupaten Dharmasraya; Kabupaten Sijunjung; Kota Sawahlunto
+0755,Solok,Sumatera Barat,Kabupaten Solok; Kabupaten Solok Selatan; Kota Solok
+0756,Pesisir Selatan,Sumatera Barat,Kabupaten Pesisir Selatan bagian barat laut
+0757,Pesisir Selatan,Sumatera Barat,Kabupaten Pesisir Selatan bagian tenggara
+0759,Kepulauan Mentawai,Sumatera Barat,Kabupaten Kepulauan Mentawai
+0760,Kuantan Singingi,Riau,Kabupaten Kuantan Singingi
+0761,Pekanbaru,Riau,Kabupaten Kampar bagian timur; Kabupaten Pelalawan; Kabupaten Siak bagian barat; Kota Pekanbaru
+0762,Kampar,Riau,Kabupaten Kampar bagian barat; Kabupaten Rokan Hulu
+0763,Kepulauan Meranti,Riau,Kabupaten Kepulauan Meranti
+0764,Siak,Riau,Kabupaten Siak bagian timur
+0765,Dumai,Riau,Kabupaten Bengkalis bagian barat daya; Kabupaten Rokan Hilir bagian barat daya; Kota Dumai
+0766,Bengkalis,Riau,Kabupaten Bengkalis bagian timur laut
+0767,Rokan Hilir,Riau,Kabupaten Rokan Hilir bagian timur
+0768,Indragiri Hilir,Riau,Kabupaten Indragiri Hilir
+0769,Indragiri Hulu,Riau,Kabupaten Indragiri Hulu
+0770,Batam,Kepulauan Riau,Kota Batam bagian tenggara (Batamindo Industrial Park)
+0771,Tanjung Pinang,Kepulauan Riau,Kabupaten Bintan; Kota Tanjungpinang
+0772,Kepulauan Anambas,Kepulauan Riau,Kabupaten Kepulauan Anambas
+0773,Natuna,Kepulauan Riau,Kabupaten Natuna
+0776,Lingga,Kepulauan Riau,Kabupaten Lingga
+0777,Karimun,Kepulauan Riau,Kabupaten Karimun bagian utara
+0778,Batam,Kepulauan Riau,Kota Batam
+0779,Karimun,Kepulauan Riau,Kabupaten Karimun bagian selatan
+0901,Timika,Papua Tengah,Timika; Tembagapura
+0902,Asmat,Papua Selatan,Kabupaten Asmat
+0910,Bandanaira,Maluku,Bandanaira
+0911,Ambon,Maluku,Ambon
+0913,Namlea,Maluku,Namlea; Namrole
+0914,Masohi,Maluku,Masohi
+0915,Bula,Maluku,Bula
+0916,Tual,Maluku,Tual
+0917,Dobo,Maluku,Dobo
+0918,Saumlaki,Maluku,Saumlaki; Maluku Barat Daya
+0921,Ternate,Maluku Utara,Kota Sofifi; Kota Ternate; Kota Tidore Kepulauan
+0922,Halmahera Barat,Maluku Utara,Kabupaten Halmahera Barat
+0923,Pulau Morotai,Maluku Utara,Kabupaten Pulau Morotai
+0924,Halmahera Utara,Maluku Utara,Kabupaten Halmahera Utara
+0927,Halmahera Selatan,Maluku Utara,Kabupaten Halmahera Selatan
+0929,Kepulauan Sula,Maluku Utara,Kabupaten Kepulauan Sula; Kabupaten Pulau Taliabu
+0931,Saparua,Maluku,Saparua
+0951,Sorong,Papua Barat Daya,Sorong
+0952,Teminabuan,Papua Barat Daya,Teminabuan
+0955,Bintuni,Papua Barat,Bintuni
+0956,Fakfak,Papua Barat,Fakfak
+0957,Kaimana,Papua Barat,Kaimana
+0966,Sarmi,Papua,Sarmi
+0967,Jayapura,Papua,Jayapura; Abepura
+0969,Wamena,Papua Pegunungan,Wamena
+0971,Merauke,Papua Selatan,Merauke
+0975,Tanah Merah,Papua Selatan,Tanah Merah
+0980,Ransiki,Papua Barat,Ransiki; Kabupaten Teluk Wondama
+0981,Biak,Papua,Biak
+0983,Serui,Papua,Serui
+0984,Dogiyai,Papua Tengah,Dogiyai
+0985,Nabire,Papua Tengah,Nabire
+0986,Manokwari,Papua Barat,Manokwari
