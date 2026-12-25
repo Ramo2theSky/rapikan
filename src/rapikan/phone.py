@@ -20,13 +20,15 @@ OPERATORS = {
 _PREFIX = {p: op for op, ps in OPERATORS.items() for p in ps}
 
 
-def _load_area_codes() -> dict[str, str]:
+def _load_area_codes() -> dict[str, dict[str, str]]:
     text = files("rapikan").joinpath("data/area_codes.csv").read_text(encoding="utf-8")
-    return {row["code"]: row["area"] for row in csv.DictReader(text.splitlines())}
+    return {row["code"]: row for row in csv.DictReader(text.splitlines())}
 
 
 # Landline area codes, 3 or 4 digits with the leading 0 ("021", "0274").
-AREA_CODES = _load_area_codes()
+# Source: id.wikipedia.org/wiki/Nomor_telepon_di_Indonesia, rebuilt with scripts/build_area_codes.py.
+_AREAS = _load_area_codes()
+AREA_CODES = {code: row["area"] for code, row in _AREAS.items()}
 
 
 @dataclass(frozen=True)
@@ -35,8 +37,10 @@ class PhoneInfo:
     e164: str              # +6281234567890
     kind: str              # mobile | landline | unknown
     operator: str | None   # Telkomsel, ... for mobile
-    area: str | None       # Jakarta, ... for landline
+    area: str | None       # Jakarta, ... for landline: the main place the code serves
     valid: bool
+    province: str | None = None    # landline only; "; "-joined when a code spans provinces
+    regions: tuple[str, ...] = ()  # landline only: every regency/city the code covers
 
 
 def _national(x) -> str:
@@ -57,9 +61,10 @@ def phone_info(x) -> PhoneInfo | None:
     if n.startswith("08"):
         op = _PREFIX.get(n[:4])
         return PhoneInfo(n, e164, "mobile", op, None, op is not None and 10 <= len(n) <= 13)
-    area = AREA_CODES.get(n[:4]) or AREA_CODES.get(n[:3])
-    if area:
-        return PhoneInfo(n, e164, "landline", None, area, 9 <= len(n) <= 12)
+    row = _AREAS.get(n[:4]) or _AREAS.get(n[:3])
+    if row:
+        return PhoneInfo(n, e164, "landline", None, row["area"], 9 <= len(n) <= 12,
+                         row["province"], tuple(row["regions"].split("; ")))
     return PhoneInfo(n, e164, "unknown", None, None, False)
 
 
